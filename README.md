@@ -60,6 +60,62 @@ The web interface is structured into sections corresponding to the key parts of 
 
 8.  **Generate Full Test Model:** Click this button to populate the JSON output textarea with a template designed to test the validity of various attributes and values with your GraphHopper backend.
 
+## Getting Started: Running Trail Tuner Locally
+
+### Prerequisites
+
+Before running Trail Tuner locally, make sure you have the following installed on your system:
+
+- **Python 3.7 or higher** - Download from [python.org](https://www.python.org/downloads/)
+- **pip** - Python package installer (usually comes with Python)
+
+### Installation Steps
+
+1. **Clone or download the repository**
+   ```bash
+   git clone <repository-url>
+   cd Trail-Tuner
+   ```
+
+2. **Create a virtual environment (recommended)**
+   ```bash
+   # Create virtual environment
+   python -m venv trail-tuner-env
+   
+   # Activate virtual environment
+   # On macOS/Linux:
+   source trail-tuner-env/bin/activate
+   # On Windows:
+   # trail-tuner-env\Scripts\activate
+   ```
+
+3. **Install required dependencies**
+   ```bash
+   pip install flask
+   ```
+
+4. **Run the application**
+   ```bash
+   python app.py
+   ```
+
+5. **Access the application**
+   - Open your web browser and navigate to: `http://localhost:5000`
+   - You should see the Trail Tuner interface
+
+### Troubleshooting
+
+- **Port already in use**: If port 5000 is already in use, Flask will automatically try the next available port (5001, 5002, etc.). Check the terminal output for the actual URL.
+- **Python not found**: Make sure Python is installed and added to your system PATH.
+- **Module not found**: Ensure you've activated your virtual environment and installed Flask.
+
+### Development Mode
+
+The application runs in debug mode by default, which means:
+- The server will automatically reload when you make changes to the code
+- Detailed error messages will be displayed in the browser
+- This is perfect for development and testing
+
 ## Behind the Scenes: Design & Implementation
 
 Trail Tuner is built as a simple, yet effective web application using:
